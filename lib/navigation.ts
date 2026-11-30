@@ -118,12 +118,12 @@ export const FOOTER_TOP_SECTIONS: readonly NavSection[] = [
     icon: "network",
     href: "#",
     links: [
-      { label: "IoT Solutions", href: "#" },
+      { label: "IoT Solutions", href: "/iot-solutions" },
       { label: "SIM for IoT", href: "#" },
-      { label: "Fleet & Asset Tracking", href: "#" },
+      { label: "Fleet & Asset Tracking", href: "/fleet-asset-tracking" },
       { label: "Smart Connectivity", href: "#" },
       { label: "Private Networks", href: "#" },
-      { label: "IoT Use Cases", href: "#" },
+      { label: "IoT Use Cases", href: "/iot-use-cases" },
     ],
   },
 ] as const;

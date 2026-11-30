@@ -1,0 +1,10 @@
+export { default as FleetTrackingHero } from "./FleetTrackingHero";
+export { default as FivePartsSection } from "./FivePartsSection";
+export { default as AssetTypesSection } from "./AssetTypesSection";
+export { default as ScopeStepsSection } from "./ScopeStepsSection";
+export { default as PrivacyFirstSection } from "./PrivacyFirstSection";
+export { default as HonestDataSection } from "./HonestDataSection";
+export { default as PlannedFeaturesSection } from "./PlannedFeaturesSection";
+export { default as MoreIotSection } from "./MoreIotSection";
+export { default as FleetTrackingFaqSection } from "./FleetTrackingFaqSection";
+export { default as FleetTrackingCta } from "./FleetTrackingCta";
