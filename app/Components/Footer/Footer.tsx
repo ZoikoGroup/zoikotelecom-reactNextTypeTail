@@ -190,7 +190,9 @@ export default function Footer() {
         />
       </svg>
 
-      <div className="relative mx-auto max-w-[1300px] px-6 pt-14 sm:px-8 lg:px-10">
+      {/* Same width and side padding as the navbar (TopBar / MainNav) so the
+          header and footer line up on both sides. */}
+      <div className="relative mx-auto max-w-[1440px] px-6 pt-14 lg:px-10">
         <div className="grid lg:grid-cols-[22%_78%]">
           {/* Brand column */}
           <div className="pb-10 lg:pr-8 lg:pt-2">
