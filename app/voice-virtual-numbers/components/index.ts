@@ -1,0 +1,10 @@
+export { default as VirtualNumbersHeroSection } from "./VirtualNumbersHeroSection";
+export { default as NumberTypes } from "./NumberTypes";
+export { default as WhatANumberCanDoSection } from "./WhatANumberCanDoSection";
+export { default as SearchByTypeAndAreaSection } from "./SearchByTypeAndAreaSection";
+export { default as MovingANumberToUsSection } from "./MovingANumberToUsSection";
+export { default as WhereYourCallsGoSection } from "./WhereYourCallsGoSection";
+export { default as WhatAQuoteWillCoverSection } from "./WhatAQuoteWillCoverSection";
+export { default as MoreLandlinesAndVoiceVirtualSection } from "./MoreLandlinesAndVoiceVirtualSection";
+export { default as VirtualNumbersFaqsSection } from "./VirtualNumbersFaqsSection";
+export { default as FindTheRightNumberForYourBusinessCta } from "./FindTheRightNumberForYourBusinessCta";

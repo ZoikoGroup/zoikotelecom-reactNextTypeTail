@@ -1,0 +1,9 @@
+export { default as SipVoipHero } from "./SipVoipHero";
+export { default as TwoWaysToCallOverIpSection } from "./TwoWaysToCallOverIpSection";
+export { default as PowerInternetAndEmergencyCallsBanner } from "./PowerInternetAndEmergencyCallsBanner";
+export { default as FourStepsToScopeItSection } from "./FourStepsToScopeItSection";
+export { default as KeepingYourNumbersSection } from "./KeepingYourNumbersSection";
+export { default as SeparateStagesClearChecksSection } from "./SeparateStagesClearChecksSection";
+export { default as MoreLandlinesAndVoiceSection } from "./MoreLandlinesAndVoiceSection";
+export { default as SipAndVoipFaqsSection } from "./SipAndVoipFaqsSection";
+export { default as LetsScopeYourIpCallingCta } from "./LetsScopeYourIpCallingCta";
