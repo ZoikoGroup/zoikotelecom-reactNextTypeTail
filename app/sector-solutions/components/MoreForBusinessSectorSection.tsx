@@ -16,7 +16,7 @@ const businessCards = [
     title: "Business Solutions",
     description: "The business hub — mobile, broadband and voice.",
     ctaLabel: "Explore",
-    href: "/business",
+    href: "/business-solutions",
     image: "/Images/sector/7.png",
     alt: "Team members collaborating during a planning session in front of a sticky-note board",
   },

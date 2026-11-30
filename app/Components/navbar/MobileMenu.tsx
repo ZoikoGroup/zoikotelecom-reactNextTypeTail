@@ -10,6 +10,7 @@ import {
   NAV_PHONE,
   NAV_UTILITY,
 } from "./data";
+import { useIsLoggedIn } from "./useIsLoggedIn";
 import { NAV_ICONS } from "./icons";
 
 type MobileMenuProps = {
@@ -18,6 +19,7 @@ type MobileMenuProps = {
 
 export default function MobileMenu({ onNavigate }: MobileMenuProps) {
   const [expandedId, setExpandedId] = useState<string | null>(null);
+  const loggedIn = useIsLoggedIn();
 
   return (
     <div
@@ -150,7 +152,7 @@ export default function MobileMenu({ onNavigate }: MobileMenuProps) {
             Contact Us
           </Link>
           <Link
-            href={NAV_ACCOUNT.href}
+            href={loggedIn ? NAV_ACCOUNT.loggedInHref : NAV_ACCOUNT.href}
             onClick={onNavigate}
             className="flex items-center justify-center gap-2 rounded-full bg-[#c4237f] py-2.5 text-sm font-bold text-white"
           >

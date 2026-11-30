@@ -212,6 +212,7 @@ export function WhatsIncluded() {
       icon: FileText,
       title: "Physical SIM",
       text: "Delivered for your existing phone. Delivery details are confirmed when you order.",
+      link: { label: "Physical SIM help", href: "/sim-esim" },
     },
     {
       icon: CardSim,
@@ -223,6 +224,7 @@ export function WhatsIncluded() {
       icon: ChartNoAxesColumnIncreasing,
       title: "Your data, your way",
       text: "Tiered or unlimited data. Any fair-use or speed limits are shown in plan details.",
+      link: { label: "Data and plan help", href: "/help-center-faqs" },
     },
   ];
   return (

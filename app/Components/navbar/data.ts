@@ -35,7 +35,12 @@ export const NAV_PHONE = {
   href: "tel:08000283030",
 } as const;
 
-export const NAV_ACCOUNT = { label: "My Account", href: "/login" } as const;
+/** My Account goes to the dashboard when logged in, otherwise to the login page. */
+export const NAV_ACCOUNT = {
+  label: "My Account",
+  href: "/login",
+  loggedInHref: "/dashboard",
+} as const;
 
 export const NAV_MAIN: readonly NavMainItem[] = [
   {
@@ -62,7 +67,12 @@ export const NAV_MAIN: readonly NavMainItem[] = [
     href: "/business-solutions",
     dropdown: BUSINESS_MENU,
   },
-  { id: "iot", label: "IoT & Connectivity", href: "#", dropdown: IOT_MENU },
+  {
+    id: "iot",
+    label: "IoT & Connectivity",
+    href: "/iot-&-connectivity-data-plans",
+    dropdown: IOT_MENU,
+  },
   {
     id: "devices",
     label: "Devices",

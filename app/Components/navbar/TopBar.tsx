@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { Accessibility, Headphones, MapPin, Phone, User } from "lucide-react";
 import {
@@ -7,6 +9,7 @@ import {
   NAV_REGION,
   NAV_UTILITY,
 } from "./data";
+import { useIsLoggedIn } from "./useIsLoggedIn";
 
 const UTILITY_ICONS = {
   accessibility: Accessibility,
@@ -31,6 +34,8 @@ function UnionJack() {
 }
 
 export default function TopBar() {
+  const loggedIn = useIsLoggedIn();
+
   return (
     <div className="bg-[#0f1b3d] text-white">
       <div className="mx-auto flex h-[48px] max-w-[1440px] items-center justify-between px-6 lg:px-10">
@@ -93,7 +98,7 @@ export default function TopBar() {
             </li>
           </ul>
           <Link
-            href={NAV_ACCOUNT.href}
+            href={loggedIn ? NAV_ACCOUNT.loggedInHref : NAV_ACCOUNT.href}
             className="flex items-center gap-2 rounded-full border border-white/70 px-4 py-1 text-sm font-bold hover:bg-white/10"
           >
             <User className="h-4 w-4" aria-hidden="true" />

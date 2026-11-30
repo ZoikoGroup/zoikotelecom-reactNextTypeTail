@@ -171,7 +171,7 @@ type HeroService = {
 const HERO_SERVICES: readonly HeroService[] = [
   {
     label: "Mobile",
-    href: "/mobile",
+    href: "/ee-mobile-plans",
     icon: Smartphone,
     ring: "border-[#ff2e93] shadow-[0_0_14px_rgba(255,46,147,0.55)]",
   },
@@ -189,19 +189,19 @@ const HERO_SERVICES: readonly HeroService[] = [
   },
   {
     label: "Business Solutions",
-    href: "/business",
+    href: "/business-solutions",
     icon: Cloud,
     ring: "border-[#3b82f6] shadow-[0_0_14px_rgba(59,130,246,0.6)]",
   },
   {
     label: "IoT & Connectivity",
-    href: "/iot",
+    href: "/iot-&-connectivity-data-plans",
     icon: Network,
     ring: "border-[#ff2e93] shadow-[0_0_14px_rgba(255,46,147,0.55)]",
   },
   {
     label: "Devices",
-    href: "/devices",
+    href: "/phone-equipment",
     icon: Laptop,
     ring: "border-[#3b82f6] shadow-[0_0_14px_rgba(59,130,246,0.6)]",
   },

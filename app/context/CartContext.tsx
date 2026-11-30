@@ -171,68 +171,58 @@ export const CartProvider = ({ children }: { children: React.ReactNode }) => {
   // const [cart, setCart] = useState<Plan[]>([]);
   const [cart, setCart] = useState<CartItem[]>([]);
 
-  // Load from localStorage
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      const stored = localStorage.getItem("cart");
-      if (stored) {
-        try {
-          setCart(JSON.parse(stored));
-        } catch {
-          // ignore corrupt cart
-        }
-      }
+  // localStorage "cart" is the single source of truth: most pages (product,
+  // accessories, EE mobile, landlines…) write to it directly. Every change made
+  // here therefore starts from the latest stored cart. Previously this provider
+  // wrote back its own copy loaded at page load, which wiped items added
+  // elsewhere since then (e.g. a product added before a broadband plan).
+  const readStoredCart = (): CartItem[] => {
+    try {
+      const stored = JSON.parse(localStorage.getItem("cart") ?? "[]");
+      return Array.isArray(stored) ? stored : [];
+    } catch {
+      return [];
     }
+  };
+
+  const saveCart = (next: CartItem[]) => {
+    localStorage.setItem("cart", JSON.stringify(next));
+    setCart(next);
+    window.dispatchEvent(new Event("cart-updated"));
+  };
+
+  // Keep this copy in sync with changes made elsewhere (other pages, other tabs).
+  useEffect(() => {
+    const sync = () => setCart(readStoredCart());
+    sync();
+    window.addEventListener("cart-updated", sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener("cart-updated", sync);
+      window.removeEventListener("storage", sync);
+    };
   }, []);
 
-  // Sync to localStorage
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      localStorage.setItem("cart", JSON.stringify(cart));
-    }
-  }, [cart]);
+  const addToCart = (newItem: CartItem) => {
+    const prev = readStoredCart();
+    const sameItem = (item: CartItem) =>
+      item.id === newItem.id &&
+      item.selectedVariant?.id === newItem.selectedVariant?.id;
 
-  // Add plan (with full details)
-  // const addToCart = (plan: Plan) => {
-  //   setCart([]);
-  //   setCart((prev) => {
-  //     const exists = prev.find((item) => item.id === plan.id);
-  //     if (exists) return prev;
-  //     return [...prev, plan];
-  //   });
-  // };
- const addToCart = (newItem: CartItem) => {
-  setCart((prev) => {
-    const existing = prev.find(
-      (item) =>
-        item.id === newItem.id &&
-        item.selectedVariant?.id ===
-          newItem.selectedVariant?.id
-    );
-
-    if (existing) {
-      return prev.map((item) =>
-        item.id === newItem.id &&
-        item.selectedVariant?.id ===
-          newItem.selectedVariant?.id
-          ? {
-              ...item,
-              quantity: item.quantity + 1,
-            }
-          : item
-      );
-    }
-
-    return [...prev, newItem];
-  });
-};
+    const next = prev.some(sameItem)
+      ? prev.map((item) =>
+          sameItem(item) ? { ...item, quantity: (item.quantity ?? 1) + 1 } : item,
+        )
+      : [...prev, newItem];
+    saveCart(next);
+  };
 
   const removeFromCart = (id: number) => {
-    setCart((prev) => prev.filter((item) => item.id !== id));
+    saveCart(readStoredCart().filter((item) => item.id !== id));
   };
 
   const clearCart = () => {
-    setCart([]);
+    saveCart([]);
   };
 
   return (

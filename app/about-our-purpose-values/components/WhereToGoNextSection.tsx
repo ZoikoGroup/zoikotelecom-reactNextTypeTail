@@ -28,7 +28,7 @@ const nextDestinations: NextDestinationCard[] = [
     description:
       "Explore connectivity for organisations and discuss your needs.",
     ctaLabel: "Explore business",
-    href: "/business",
+    href: "/business-solutions",
     image: "/Images/vals/6.png",
     imageAlt:
       "Modern office corridor with glass partitions and workspace furnishings",

@@ -462,6 +462,9 @@ export default function DashboardPage() {
         // valid, 401/403 means it isn't.
         const res = await authFetch(`${API}/api/v1/my-orders/`);
         if (res.status === 401 || res.status === 403) {
+          // Expired/invalid login: forget it so "My Account" links to Login again.
+          localStorage.removeItem("token");
+          localStorage.removeItem("user");
           setAuthed(false);
           router.replace(`${LOGIN_PATH}?next=${encodeURIComponent("/dashboard")}`);
           return;

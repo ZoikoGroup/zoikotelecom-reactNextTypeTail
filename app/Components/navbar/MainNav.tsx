@@ -20,6 +20,8 @@ const getCartCount = () => {
 type MainNavProps = {
   openId: string | null;
   onOpen: (id: string) => void;
+  onHoverOpen: (id: string) => void;
+  onHoverCancel: () => void;
   onNavigate: () => void;
   mobileOpen: boolean;
   onToggleMobile: () => void;
@@ -29,6 +31,8 @@ type MainNavProps = {
 export default function MainNav({
   openId,
   onOpen,
+  onHoverOpen,
+  onHoverCancel,
   onNavigate,
   mobileOpen,
   onToggleMobile,
@@ -70,7 +74,8 @@ export default function MainNav({
             return (
               <li
                 key={item.id}
-                onMouseEnter={() => onOpen(item.id)}
+                onMouseEnter={() => onHoverOpen(item.id)}
+                onMouseLeave={onHoverCancel}
                 onFocus={() => onOpen(item.id)}
               >
                 <Link
