@@ -182,7 +182,7 @@ function Hero() {
               <ChevronRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <Link
-              href="/sim"
+              href="/ee-mobile-plans#plans"
               className="inline-flex items-center rounded-xl border-2 border-white/80 px-8 py-4 text-base font-semibold transition-colors hover:bg-white/10"
             >
               See SIM-only plans
@@ -1035,7 +1035,7 @@ export default function SimPage() {
             Speak to our team
           </Link>
           <Link
-            href="/sim"
+            href="/ee-mobile-plans#plans"
             className="rounded-full border-2 border-white/70 bg-white/10 px-8 py-3.5 text-sm font-semibold [font-family:var(--font-ee-heading)] hover:bg-white/20"
           >
             See SIM-only plans

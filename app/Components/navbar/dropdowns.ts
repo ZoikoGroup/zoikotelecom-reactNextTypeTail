@@ -226,12 +226,12 @@ export const BUSINESS_MENU: NavDropdown = {
 
 export const IOT_MENU: NavDropdown = {
   eyebrow: "IoT & Connectivity",
-  seeAll: { label: "See all IoT & Connectivity →", href: "#" },
+  seeAll: { label: "See all IoT & Connectivity →", href: "/iot-&-connectivity-data-plans" },
   image: {
     src: "/Images/navbar/5.png",
     alt: "Woman smiling at her phone near a red London bus",
     title: ["Connected", "Solutions for", "People, Vehicles", "and Things"],
-    cta: { label: "Explore IoT", href: "#" },
+    cta: { label: "Explore IoT", href: "/iot-&-connectivity-data-plans" },
   },
   items: [
     {

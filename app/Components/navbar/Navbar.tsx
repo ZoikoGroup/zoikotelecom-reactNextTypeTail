@@ -10,7 +10,8 @@ import TopBar from "./TopBar";
 import { useMegaMenu } from "./useMegaMenu";
 
 export default function Navbar() {
-  const { openId, open, scheduleClose, cancelClose, closeNow } = useMegaMenu();
+  const { openId, open, hoverOpen, cancelOpen, scheduleClose, cancelClose, closeNow } =
+    useMegaMenu();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const closeSearch = useCallback(() => setSearchOpen(false), []);
@@ -62,10 +63,15 @@ export default function Navbar() {
       className="sticky top-0 z-50 w-full bg-white"
       onMouseLeave={scheduleClose}
     >
-      <TopBar />
+      {/* Entering the top bar closes any menu, e.g. on the way to My Account. */}
+      <div onMouseEnter={closeNow}>
+        <TopBar />
+      </div>
       <MainNav
         openId={openId}
         onOpen={open}
+        onHoverOpen={hoverOpen}
+        onHoverCancel={cancelOpen}
         onNavigate={navigate}
         mobileOpen={mobileOpen}
         onToggleMobile={() => setMobileOpen((o) => !o)}

@@ -54,7 +54,7 @@ export default function ConnectingPeopleAndBusinesses() {
                 Explore mobile plans for everyday life.
               </p>
               <Link
-                href="/mobile"
+                href="/ee-mobile-plans"
                 className="mt-4 inline-flex items-center text-[12px] font-bold text-white transition-colors hover:text-[#F9A8D4]"
               >
                 Explore mobile plans
@@ -368,7 +368,7 @@ export default function ConnectingPeopleAndBusinesses() {
                 Explore connectivity for organisations.
               </p>
               <Link
-                href="/business"
+                href="/business-solutions"
                 className="mt-3.5 inline-flex w-fit items-center text-[11.5px] font-bold text-[#D91B78] transition-colors hover:text-[#b31261]"
               >
                 Explore business connectivity
@@ -443,7 +443,7 @@ export default function ConnectingPeopleAndBusinesses() {
                 Discuss your connected-device requirements.
               </p>
               <Link
-                href="/iot"
+                href="/iot-&-connectivity-data-plans"
                 className="mt-3.5 inline-flex w-fit items-center text-[11.5px] font-bold text-[#D91B78] transition-colors hover:text-[#b31261]"
               >
                 Discuss IoT needs

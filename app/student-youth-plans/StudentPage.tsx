@@ -174,7 +174,7 @@ function Hero() {
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link
-              href="/sim"
+              href="/ee-mobile-plans#plans"
               className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#e0218a] to-[#c4237f] px-8 py-4 text-base font-semibold shadow-[0_12px_30px_rgba(224,33,138,0.4)] transition-transform hover:-translate-y-0.5"
             >
               View current mobile plans
@@ -854,7 +854,7 @@ function StudentYouthOffers() {
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link
-              href="/sim"
+              href="/ee-mobile-plans#plans"
               className="rounded-full bg-gradient-to-r from-[#8e24aa] to-[#6a1b9a] px-6 py-2.5 text-xs font-semibold text-white transition-transform hover:-translate-y-0.5"
             >
               General plans
@@ -956,7 +956,7 @@ function SimEsimOrNewPhone() {
               A SIM-only plan works with the phone you already have.
             </p>
             <Link
-              href="/sim"
+              href="/ee-mobile-plans#plans"
               className="mt-4 inline-block text-xs font-bold text-[#a3227f] hover:underline"
             >
               SIM-only plans →
@@ -1196,7 +1196,7 @@ export default function StudentPage() {
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Link
-            href="/sim"
+            href="/ee-mobile-plans#plans"
             className="rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-[#a3227f] [font-family:var(--font-ee-heading)] transition-transform hover:-translate-y-0.5"
           >
             Explore current mobile plans

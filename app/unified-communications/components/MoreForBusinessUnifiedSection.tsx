@@ -16,7 +16,7 @@ const businessCards = [
     title: "Business Solutions",
     description: "The business hub — mobile, broadband and voice.",
     ctaLabel: "Explore",
-    href: "/business",
+    href: "/business-solutions",
     image: "/Images/uni/9.png",
     imageClass: "object-cover object-center",
     alt: "Modern glass-walled meeting room and workspace interior",

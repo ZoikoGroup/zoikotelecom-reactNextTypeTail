@@ -23,7 +23,7 @@ const ACTIONS = [
   },
   {
     label: "Explore business solutions",
-    href: "/business",
+    href: "/business-solutions",
     primary: false,
     chevron: false,
   },

@@ -12,7 +12,7 @@ const bannerContent = {
   },
   secondary: {
     label: "Business Solutions",
-    href: "/business",
+    href: "/business-solutions",
   },
 } as const;
 
