@@ -92,7 +92,7 @@ export const FOOTER_TOP_SECTIONS: readonly NavSection[] = [
     links: [
       { label: "Home Phone", href: "/landlines-home-phone" },
       { label: "Business Voice", href: "/landlines-business-voice" },
-      { label: "SIP & VoIP", href: "#" },
+      { label: "SIP & VoIP", href: "/voice-sip-voip" },
       { label: "Virtual Numbers", href: "/landlines-virtual-numbers" },
       { label: "Call Features", href: "/call-features" },
       { label: "International Calling", href: "/international-calling" },
@@ -119,10 +119,10 @@ export const FOOTER_TOP_SECTIONS: readonly NavSection[] = [
     href: "#",
     links: [
       { label: "IoT Solutions", href: "/iot-solutions" },
-      { label: "SIM for IoT", href: "#" },
+      { label: "SIM for IoT", href: "/iot-sim" },
       { label: "Fleet & Asset Tracking", href: "/fleet-asset-tracking" },
-      { label: "Smart Connectivity", href: "#" },
-      { label: "Private Networks", href: "#" },
+      { label: "Smart Connectivity", href: "/iot-smart-connectivity" },
+      { label: "Private Networks", href: "/iot-private-networks" },
       { label: "IoT Use Cases", href: "/iot-use-cases" },
     ],
   },
