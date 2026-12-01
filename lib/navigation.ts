@@ -78,8 +78,8 @@ export const FOOTER_TOP_SECTIONS: readonly NavSection[] = [
     links: [
       { label: "Broadband Plans", href: "/bt-broadband" },
       { label: "Full Fibre", href: "/full-fibre" },
-      { label: "Ultrafast Broadband", href: "/ultrafast-broadband" },
-      { label: "Home Broadband", href: "/home-broadband" },
+      { label: "Ultrafast Broadband", href: "/footer-ultra-broadband" },
+      { label: "Home Broadband", href: "/footer-home-broadband" },
       { label: "Business Fibre", href: "#" },
       { label: "Check Availability", href: "/broadband-check-availability" },
     ],
