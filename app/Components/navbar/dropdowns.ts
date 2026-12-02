@@ -255,7 +255,7 @@ export const IOT_MENU: NavDropdown = {
     {
       label: "Connected Vehicles & Fleets",
       description: "Keep vehicles and drivers connected",
-      href: "#",
+      href: "/fleet-asset-tracking",
       icon: "car",
     },
     {
@@ -286,7 +286,7 @@ export const DEVICES_MENU: NavDropdown = {
     {
       label: "Mobile Phones",
       description: "The latest smartphones",
-      href: "#",
+      href: "/mobile-phones",
       icon: "smartphone",
     },
     {
@@ -304,7 +304,7 @@ export const DEVICES_MENU: NavDropdown = {
     {
       label: "Tablets",
       description: "Cellular and Wi-Fi tablets",
-      href: "#",
+      href: "/tablets",
       icon: "tablet",
     },
     {
