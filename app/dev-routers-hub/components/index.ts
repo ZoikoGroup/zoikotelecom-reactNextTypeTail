@@ -1,0 +1,9 @@
+export { default as RoutersHero } from "./RoutersHero";
+export { default as WhoDoesWhatEquipmentSection } from "./WhoDoesWhatEquipmentSection";
+export { default as WhatDoesYourLineNeedSection } from "./WhatDoesYourLineNeedSection";
+export { default as PlacementMeshAndWifiNamesSection } from "./PlacementMeshAndWifiNamesSection";
+export { default as GettingConnectedSection } from "./GettingConnectedSection";
+export { default as KeepYourNetworkSecureSection } from "./KeepYourNetworkSecureSection";
+export { default as BoughtLoanedOrIncludedSection } from "./BoughtLoanedOrIncludedSection";
+export { default as RoutersClosingSections } from "./RoutersClosingSections";
+export { default as TheRightKitForYourLineCta } from "./TheRightKitForYourLineCta";

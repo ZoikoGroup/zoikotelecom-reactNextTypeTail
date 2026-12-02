@@ -139,7 +139,7 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
       { label: "Mobile Phones", href: "/mobile-phones" },
       { label: "Tablets", href: "/tablets" },
       { label: "Laptops", href: "/laptops" },
-      { label: "Routers & Hubs", href: "#" },
+      { label: "Routers & Hubs", href: "/dev-routers-hub" },
       { label: "Accessories", href: "/footer-accessories" },
       { label: "Trade In & Upgrade", href: "#" },
     ],
