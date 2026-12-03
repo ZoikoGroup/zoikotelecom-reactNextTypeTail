@@ -141,7 +141,7 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
       { label: "Laptops", href: "/laptops" },
       { label: "Routers & Hubs", href: "/dev-routers-hub" },
       { label: "Accessories", href: "/footer-accessories" },
-      { label: "Trade In & Upgrade", href: "#" },
+      { label: "Trade In & Upgrade", href: "/trade-in-upgrade" },
     ],
   },
   {
@@ -187,8 +187,8 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
       { label: "Become a Partner", href: "/become-a-reseller" },
       { label: "Partner Resources", href: "#" },
       { label: "Technology Partners", href: "#" },
-      { label: "Channel Support", href: "#" },
-      { label: "Partner Login", href: "/login" },
+      { label: "Channel Support", href: "/channel-support" },
+      { label: "Partner Login", href: "/partner-login" },
     ],
   },
   {
