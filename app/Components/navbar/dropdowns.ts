@@ -298,7 +298,7 @@ export const DEVICES_MENU: NavDropdown = {
     {
       label: "Trade In & Upgrade",
       description: "Trade in your old device",
-      href: "#",
+      href: "/trade-in-upgrade",
       icon: "refresh",
     },
     {
