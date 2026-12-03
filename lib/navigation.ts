@@ -186,7 +186,7 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
       { label: "Partner Programme", href: "/become-a-reseller" },
       { label: "Become a Partner", href: "/become-a-reseller" },
       { label: "Partner Resources", href: "#" },
-      { label: "Technology Partners", href: "#" },
+      { label: "Technology Partners", href: "/partners-technology-partners" },
       { label: "Channel Support", href: "/channel-support" },
       { label: "Partner Login", href: "/partner-login" },
     ],
