@@ -183,7 +183,7 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
     icon: "handshake",
     href: "/become-a-reseller",
     links: [
-      { label: "Partner Programme", href: "/become-a-reseller" },
+      { label: "Partner Programme", href: "/partners-partner-programme" },
       { label: "Become a Partner", href: "/become-a-reseller" },
       { label: "Partner Resources", href: "#" },
       { label: "Technology Partners", href: "/partners-technology-partners" },

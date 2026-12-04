@@ -1,0 +1,11 @@
+export { default as PartnerProgramme } from "./PartnerProgramme";
+export { default as PartnerProgrammeHero } from "./PartnerProgrammeHero";
+export { default as PartnerModelsSection } from "./PartnerModelsSection";
+export { default as AudienceResponsibilitiesSection } from "./AudienceResponsibilitiesSection";
+export { default as ServicesSection } from "./ServicesSection";
+export { default as BenefitsSection } from "./BenefitsSection";
+export { default as EnrolmentSection } from "./EnrolmentSection";
+export { default as ReadinessSection } from "./ReadinessSection";
+export { default as PartnerFaqSection } from "./PartnerFaqSection";
+export { default as ExploreProgrammeSection } from "./ExploreProgrammeSection";
+export { default as PartnerProgrammeCta } from "./PartnerProgrammeCta";
