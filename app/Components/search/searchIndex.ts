@@ -100,7 +100,7 @@ const EXTRA_PAGES: Omit<SearchEntry, "id" | "keywords">[] = [
   { title: "Privacy Policy", description: "How we use and protect your data", href: "/privacy-policy", icon: "shieldCheck", category: "About" },
   { title: "Terms & Conditions", description: "Our terms of service", href: "/terms-and-conditions", icon: "book", category: "About" },
   { title: "Cookies Policy", description: "How we use cookies", href: "/cookies-policy", icon: "book", category: "About" },
-  { title: "Vulnerability Policy", description: "Support for customers in vulnerable circumstances", href: "/vulnerability-policy", icon: "shield", category: "About" },
+  { title: "Vulnerability Policy", description: "Support for customers in vulnerable circumstances", href: "/legal-vulnerability-policy", icon: "shield", category: "About" },
   { title: "Modern Slavery Policy", description: "Our modern slavery statement", href: "/modern-slavery-policy", icon: "book", category: "About" },
 ];
 

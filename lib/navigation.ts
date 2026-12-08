@@ -212,10 +212,10 @@ export const FOOTER_POLICY_LINKS: readonly NavLink[] = [
   { label: "Terms & Conditions", href: "/terms-and-conditions" },
   { label: "Cookie Policy", href: "/cookies-policy" },
   { label: "Accessibility", href: "#" },
-  { label: "Vulnerability Policy", href: "/vulnerability-policy" },
   { label: "Modern Slavery Policy", href: "/modern-slavery-policy" },
   { label: "ESG Policy", href: "/esg-policy" },
   { label: "Zoiko Policies", href: "/legal-zoiko-policies" },
+  { label: "Vulnerability Policy", href: "/legal-vulnerability-policy" },
 ] as const;
 
 export const FOOTER_LEGAL = [

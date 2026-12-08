@@ -5,7 +5,7 @@ const CARDS: { icon: IconName; color: string; title: string; text: string; cta: 
   {
     icon: "heart", color: "#e6177e", title: "Need extra support?",
     text: "If something makes it harder to use our services, we can help. You don’t need to give a diagnosis.",
-    cta: "Read the Vulnerability Policy", href: "/vulnerability-policy",
+    cta: "Read the Vulnerability Policy", href: "/legal-vulnerability-policy",
   },
   {
     icon: "headphones", color: "#3b6bff", title: "A question about a policy?",
