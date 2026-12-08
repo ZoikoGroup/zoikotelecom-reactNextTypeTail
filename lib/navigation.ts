@@ -150,7 +150,7 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
     icon: "headphones",
     href: "/faqs",
     links: [
-      { label: "Help Centre", href: "/help-center-faqs" },
+      { label: "Help Centre & FAQs", href: "/help-center-faqs" },
       { label: "Billing & Payments", href: "/support-billing-payments" },
       { label: "Manage My Account", href: "/dashboard" },
       { label: "Help Centre", href: "/help-centre" },
@@ -160,6 +160,13 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
       { label: "Service Status", href: "/service-status" },
       { label: "Technical Support", href: "#" },
       { label: "Contact Support", href: "/contact-support" },
+      { label: "Help Centre", href: "/support-help-center" },
+      { label: "Billing & Payments", href: "#" },
+      { label: "Manage My Account", href: "/support-manage-my-account" },
+      { label: "Troubleshoot a Service", href: "/support-troubleshoot-a-service" },
+      { label: "Service Status", href: "#" },
+      { label: "Technical Support", href: "/support-technical-support" },
+      { label: "Contact Support", href: "/contact" },
     ],
   },
   {
@@ -215,7 +222,7 @@ export const FOOTER_POLICY_LINKS: readonly NavLink[] = [
   { label: "Vulnerability Policy", href: "/vulnerability-policy" },
   { label: "Modern Slavery Policy", href: "/modern-slavery-policy" },
   { label: "ESG Policy", href: "/esg-policy" },
-  { label: "Zoiko Policies", href: "/privacy-policy" },
+  { label: "Zoiko Policies", href: "/legal-zoiko-policies" },
 ] as const;
 
 export const FOOTER_LEGAL = [

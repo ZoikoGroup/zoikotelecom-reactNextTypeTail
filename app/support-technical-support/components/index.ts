@@ -1,0 +1,10 @@
+export { default as TechnicalSupport } from "./TechnicalSupport";
+export { default as TechSupportHero } from "./TechSupportHero";
+export { default as ServiceTroubleshooter } from "./ServiceTroubleshooter";
+export { default as ChooseServiceSection } from "./ChooseServiceSection";
+export { default as Troubleshooter } from "./Troubleshooter";
+export { default as WhenToStopSection } from "./WhenToStopSection";
+export { default as BusinessShareSection } from "./BusinessShareSection";
+export { default as TechSupportFaqSection } from "./TechSupportFaqSection";
+export { default as MoreHelpSection } from "./MoreHelpSection";
+export { default as TechSupportCta } from "./TechSupportCta";
