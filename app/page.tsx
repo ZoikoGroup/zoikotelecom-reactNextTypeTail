@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaArrowRight, FaCheck, FaStar } from "react-icons/fa";
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 
 import {
   ChevronRight,
@@ -165,7 +166,6 @@ type HeroService = {
   label: string;
   href: string;
   icon: LucideIcon;
-  ring: string;
 };
 
 const HERO_SERVICES: readonly HeroService[] = [
@@ -173,37 +173,31 @@ const HERO_SERVICES: readonly HeroService[] = [
     label: "Mobile",
     href: "/ee-mobile-plans",
     icon: Smartphone,
-    ring: "border-[#ff2e93] shadow-[0_0_14px_rgba(255,46,147,0.55)]",
   },
   {
     label: "Broadband",
     href: "/broadband",
     icon: Wifi,
-    ring: "border-[#3b82f6] shadow-[0_0_14px_rgba(59,130,246,0.6)]",
   },
   {
     label: "Landlines & Voice",
     href: "/landlines",
     icon: Phone,
-    ring: "border-[#a855f7] shadow-[0_0_14px_rgba(168,85,247,0.6)]",
   },
   {
     label: "Business Solutions",
     href: "/business-solutions",
     icon: Cloud,
-    ring: "border-[#3b82f6] shadow-[0_0_14px_rgba(59,130,246,0.6)]",
   },
   {
     label: "IoT & Connectivity",
     href: "/iot-&-connectivity-data-plans",
     icon: Network,
-    ring: "border-[#ff2e93] shadow-[0_0_14px_rgba(255,46,147,0.55)]",
   },
   {
     label: "Devices",
     href: "/phone-equipment",
     icon: Laptop,
-    ring: "border-[#3b82f6] shadow-[0_0_14px_rgba(59,130,246,0.6)]",
   },
 ] as const;
 
@@ -212,91 +206,109 @@ export default function Home() {
     <HomeClientWrapper>
       <div className="">
         {/* ─── HERO ───────────────────────────────────────────── */}
-        <section className="relative min-h-[600px] w-full overflow-hidden bg-[#0b1040] text-white lg:min-h-[640px]">
-          <Image
-            src="/Images/Homepage/background.png"
-            alt="hero image"
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-[70%_center]"
-          />
+        {/* Fills exactly one screen below the sticky navbar (48px top bar +
+            70px main nav + 1px border = 119px), so on load nothing is cut
+            off and nothing below it peeks in. On short or narrow screens it
+            grows instead of squashing its content. */}
+        <section className="relative flex min-h-[calc(100svh-119px)] w-full overflow-hidden bg-[#0a0c3c] text-white lg:h-[calc(100svh-119px)] lg:min-h-[600px]">
+          {/* On desktop the photo starts 16% in from the left, so the woman
+              sits right of centre and a solid navy panel holds the text. */}
+          <div className="hero-zoom absolute inset-y-0 right-0 left-0 lg:left-[16%]">
+            <Image
+              src="/Images/Homepage/new-banner.webp"
+              alt="Woman smiling at her phone on the Thames path with Tower Bridge lit up at dusk"
+              fill
+              priority
+              sizes="(min-width: 1024px) 84vw, 100vw"
+              className="object-cover object-[62%_center] lg:object-center"
+            />
+          </div>
 
-          {/* Left readability gradient (mobile stronger) */}
+          {/* Navy fade behind the text only; it is gone before it reaches
+              the woman so she stays clear. Mobile needs it stronger. */}
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-r from-[#0b1040]/80 via-[#0b1040]/30 to-transparent lg:from-[#0b1040]/40 lg:via-transparent"
-          />
-          {/* Bottom fade */}
-          <div
-            aria-hidden="true"
-            className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0b1040]/90 to-transparent"
+            className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,12,60,0.95)_0%,rgba(10,12,60,0.75)_55%,rgba(10,12,60,0.25)_100%)] lg:bg-[linear-gradient(90deg,#0a0c3c_0%,#0a0c3c_16%,rgba(10,12,60,0.8)_24%,rgba(10,12,60,0.35)_34%,rgba(10,12,60,0)_42%)]"
           />
 
-          <div className="relative mx-auto flex min-h-[600px] max-w-[1360px] flex-col justify-between px-5 pb-6 pt-12 md:px-10 lg:min-h-[640px] lg:pt-16">
-            <div className="flex max-w-[520px] gap-5">
-              <span
-                aria-hidden="true"
-                className="w-1 shrink-0 self-stretch rounded-full max-h-47 bg-gradient-to-b from-[#ff2e93] to-[#c12172]"
-              />
-
-              <div>
-                <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
+          <div className="relative mx-auto flex w-full max-w-[1360px] flex-col justify-between gap-10 px-5 py-8 md:px-10 lg:py-10">
+            <div className="flex flex-1 flex-col justify-center">
+              <div className="hero-rise flex gap-5">
+                <span
+                  aria-hidden="true"
+                  className="w-1 shrink-0 rounded-full bg-gradient-to-b from-[#ff2e93] to-[#c12172]"
+                />
+                <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl xl:text-7xl">
                   The UK&rsquo;s
                   <span className="block">Connected</span>
-                  <span className="block font-medium italic text-[#ff2e93]">
-                    Lifestyle
-                  </span>
+                  <span className="block italic text-[#ff2e93]">Lifestyle</span>
                 </h1>
+              </div>
 
-                <p className="mt-6 max-w-[430px] text-base leading-7 text-white/95 sm:text-lg">
-                  Mobile, broadband, landlines and smart connectivity for homes,
-                  businesses and a more connected UK.
-                </p>
+              <p
+                className="hero-rise mt-6 max-w-[420px] text-base leading-7 text-white/90 sm:text-lg"
+                style={{ "--d": "120ms" } as CSSProperties}
+              >
+                Mobile, broadband, landlines and smart connectivity for homes,
+                businesses and a more connected UK.
+              </p>
 
-                <div className="mt-8 flex flex-col items-start gap-4">
-                  <Link
-                    href="/ee-mobile-plans"
-                    className="inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-[#e6007e] to-[#c12172] px-8 py-3.5 text-sm font-semibold text-white shadow-[0_8px_24px_rgba(230,0,126,0.4)] transition-opacity hover:opacity-95 sm:text-base"
-                  >
-                    Explore Our Services
-                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
+              <div
+                className="hero-rise mt-8 flex flex-wrap items-center gap-4"
+                style={{ "--d": "240ms" } as CSSProperties}
+              >
+                <Link
+                  href="#services"
+                  className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#e6007e] to-[#c12172] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_8px_24px_rgba(230,0,126,0.4)] transition hover:brightness-110 sm:text-base"
+                >
+                  Explore Our Services
+                  <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
 
-                  <Link
-                    href="/contact"
-                    className="inline-flex items-center gap-2.5 rounded-full border border-white/60 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-colors hover:bg-white/15 sm:text-base"
-                  >
-                    <MapPin className="h-4 w-4" aria-hidden="true" />
-                    Check Availability
-                  </Link>
-                </div>
+                <Link
+                  href="/broadband-check-availability"
+                  className="inline-flex items-center gap-2.5 rounded-full border border-white/70 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-colors hover:bg-white/15 sm:text-base"
+                >
+                  <MapPin className="h-4 w-4" aria-hidden="true" />
+                  Check Availability
+                </Link>
               </div>
             </div>
 
-            {/* Services strip */}
+            {/* Services strip: colours and border live in .hero-strip
+                (globals.css) to match the Figma values exactly. */}
             <nav
-              aria-label="Services"
-              className="mt-12 border-t border-white/10 pt-5"
+              aria-label="Our services"
+              className="hero-strip hero-rise"
+              style={{ "--d": "360ms" } as CSSProperties}
             >
-              <ul className="grid grid-cols-2 gap-y-4 sm:grid-cols-3 lg:grid-cols-6 lg:gap-y-0">
-                {HERO_SERVICES.map((service) => {
+              <ul className="relative grid grid-cols-3 lg:grid-cols-6">
+                {HERO_SERVICES.map((service, i) => {
                   const Icon = service.icon;
                   return (
                     <li
                       key={service.label}
-                      className="lg:border-l lg:border-white/20 lg:first:border-l-0"
+                      className="hero-rise relative lg:[&:not(:first-child)]:before:absolute lg:[&:not(:first-child)]:before:inset-y-5 lg:[&:not(:first-child)]:before:left-0 lg:[&:not(:first-child)]:before:w-px lg:[&:not(:first-child)]:before:bg-[#d91c7b]/70"
+                      style={{ "--d": `${420 + i * 70}ms` } as CSSProperties}
                     >
                       <Link
                         href={service.href}
-                        className="flex items-center gap-3 px-2 py-1 text-sm font-semibold leading-5 text-white lg:justify-center lg:px-3"
+                        className="group relative flex h-full flex-col items-center justify-center gap-2.5 px-2 py-4 text-center text-xs font-semibold text-white outline-none sm:text-sm lg:py-5"
                       >
-                        <span
-                          className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border-2 bg-[#0b1040]/60 ${service.ring}`}
-                        >
-                          <Icon className="h-5 w-5" aria-hidden="true" />
+                        <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#0a0e3c]/55 transition-all duration-300 ease-out group-hover:-translate-y-1 group-hover:bg-gradient-to-br group-hover:from-[#e91e8c] group-hover:to-[#7b2d8b] group-hover:shadow-[0_6px_18px_rgba(233,30,140,0.55)] group-focus-visible:-translate-y-1 group-focus-visible:bg-[#e91e8c]">
+                          <Icon
+                            className="h-5 w-5 transition-transform duration-300 group-hover:scale-110"
+                            aria-hidden="true"
+                          />
                         </span>
-                        <span className="max-w-[110px]">{service.label}</span>
+                        <span className="transition-colors duration-300 group-hover:text-[#ff7cc0]">
+                          {service.label}
+                        </span>
+                        {/* underline that grows from the centre on hover */}
+                        <span
+                          aria-hidden="true"
+                          className="absolute bottom-2 left-1/2 h-0.5 w-10 -translate-x-1/2 scale-x-0 rounded-full bg-gradient-to-r from-[#d91c7b] to-[#5ea4cd] transition-transform duration-300 group-hover:scale-x-100 group-focus-visible:scale-x-100"
+                        />
                       </Link>
                     </li>
                   );
@@ -307,7 +319,10 @@ export default function Home() {
         </section>
 
         {/* ─── SERVICES ───────────────────────────────────────── */}
-        <section className="bg-neutral-50 py-20 dark:bg-neutral-900 lg:py-28">
+        <section
+          id="services"
+          className="scroll-mt-[119px] bg-neutral-50 py-20 dark:bg-neutral-900 lg:py-28"
+        >
           <div className="mx-auto max-w-[1320px] px-5">
             {/* Heading */}
             <div className="mx-auto mb-14 max-w-2xl text-center">
