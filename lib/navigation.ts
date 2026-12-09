@@ -176,7 +176,7 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
     href: "/about-us",
     links: [
       { label: "Our Company", href: "/about-our-story" },
-      { label: "Why Zoiko", href: "/why-zoiko" },
+      { label: "Why Zoiko", href: "/about-why-zoiko" },
       { label: "Leadership & Governance", href: "/leadership-board" },
       { label: "Sustainability (ESG)", href: "/sustainability-esg" },
       { label: "Careers", href: "/careers-at-zoiko" },
@@ -206,7 +206,7 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
     links: [
       { label: "News", href: "/footer-news-news" },
       { label: "Blogs", href: "/blogs-news" },
-      { label: "Press Releases", href: "#" },
+      { label: "Press Releases", href: "/press-releases" },
       { label: "Case Studies", href: "#" },
       { label: "Insights & Guides", href: "/footer-news-insights-guides" },
       { label: "FAQs", href: "/faqs" },
@@ -218,9 +218,9 @@ export const FOOTER_POLICY_LINKS: readonly NavLink[] = [
   { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Terms & Conditions", href: "/terms-and-conditions" },
   { label: "Cookie Policy", href: "/cookies-policy" },
-  { label: "Accessibility", href: "#" },
-  { label: "Modern Slavery Policy", href: "/modern-slavery-policy" },
-  { label: "ESG Policy", href: "/esg-policy" },
+  { label: "Accessibility", href: "/legal-accessibility" },
+  { label: "Modern Slavery Policy", href: "/legal-modern-slavery-policy" },
+  { label: "ESG Policy", href: "/legal-esg-policy" },
   { label: "Zoiko Policies", href: "/legal-zoiko-policies" },
   { label: "Vulnerability Policy", href: "/legal-vulnerability-policy" },
 ] as const;
