@@ -197,11 +197,11 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
     icon: "layers",
     href: "/blogs-news",
     links: [
-      { label: "News", href: "/blogs-news" },
+      { label: "News", href: "/footer-news-news" },
       { label: "Blogs", href: "/blogs-news" },
       { label: "Press Releases", href: "#" },
       { label: "Case Studies", href: "#" },
-      { label: "Insights & Guides", href: "#" },
+      { label: "Insights & Guides", href: "/footer-news-insights-guides" },
       { label: "FAQs", href: "/faqs" },
     ],
   },

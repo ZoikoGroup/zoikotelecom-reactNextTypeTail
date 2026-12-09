@@ -1,0 +1,10 @@
+export { default as ZoikoNewsHero } from "./ZoikoNewsHero";
+export { default as ContentTypesSection } from "./ContentTypesSection";
+export { default as NewsDesksSection } from "./NewsDesksSection";
+export { default as SearchNewsSection } from "./SearchNewsSection";
+export { default as ArticleAnatomySection } from "./ArticleAnatomySection";
+export { default as CorrectionsUpdatesSection } from "./CorrectionsUpdatesSection";
+export { default as PublishingProcessSection } from "./PublishingProcessSection";
+export { default as NewsFaqsSection } from "./NewsFaqsSection";
+export { default as KeepReadingSection } from "./KeepReadingSection";
+export { default as NewsBottomCta } from "./NewsBottomCta";
