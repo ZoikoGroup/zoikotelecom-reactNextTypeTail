@@ -1,0 +1,10 @@
+export { default as NewsBlogs } from "./NewsBlogs";
+export { default as BlogsHero } from "./BlogsHero";
+export { default as ReviewNotice } from "./ReviewNotice";
+export { default as TopicsSection } from "./TopicsSection";
+export { default as FeaturedSection } from "./FeaturedSection";
+export { default as TrustSection } from "./TrustSection";
+export { default as SearchSection } from "./SearchSection";
+export { default as BlogsFaqSection } from "./BlogsFaqSection";
+export { default as MoreSection } from "./MoreSection";
+export { default as BlogsCta } from "./BlogsCta";

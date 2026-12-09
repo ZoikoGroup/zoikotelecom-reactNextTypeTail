@@ -25,7 +25,7 @@ export const NAV_AUDIENCE = [
 ] as const;
 
 export const NAV_UTILITY = [
-  { id: "accessibility", label: "Accessibility", href: "#" },
+  { id: "accessibility", label: "Accessibility", href: "/legal-accessibility" },
   { id: "support", label: "Support", href: "/faqs" },
   { id: "store", label: "Find a Store", href: "#" },
 ] as const;

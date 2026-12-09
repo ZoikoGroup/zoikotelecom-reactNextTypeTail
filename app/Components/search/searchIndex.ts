@@ -79,8 +79,9 @@ const PAGE_KEYWORDS: Record<string, string[]> = {
   "/login": ["track order", "order status", "my account", "sign in", "login", "bill", "billing"],
   "/contact": ["contact","call us", "email", "book", "appointment", "visit"],
   "/blogs-news": ["blog", "news", "press", "articles"],
-  "/esg-policy": ["esg", "environment", "sustainability", "green"],
+  "/legal-esg-policy": ["esg", "environment", "sustainability", "green"],
   "/why-zoiko": ["why", "reviews", "benefits"],
+  "/about-why-zoiko": ["why zoiko", "why choose", "reasons", "about"],
 };
 
 /** Pages that are not in the navbar menus but should be findable. */
@@ -101,7 +102,10 @@ const EXTRA_PAGES: Omit<SearchEntry, "id" | "keywords">[] = [
   { title: "Terms & Conditions", description: "Our terms of service", href: "/terms-and-conditions", icon: "book", category: "About" },
   { title: "Cookies Policy", description: "How we use cookies", href: "/cookies-policy", icon: "book", category: "About" },
   { title: "Vulnerability Policy", description: "Support for customers in vulnerable circumstances", href: "/legal-vulnerability-policy", icon: "shield", category: "About" },
-  { title: "Modern Slavery Policy", description: "Our modern slavery statement", href: "/modern-slavery-policy", icon: "book", category: "About" },
+  { title: "Accessibility", description: "Reading options, known issues and how to report a barrier", href: "/legal-accessibility", icon: "shield", category: "About" },
+  { title: "Why Zoiko?", description: "Honest reasons to choose Zoiko Telecom, and what to check first", href: "/about-why-zoiko", icon: "users", category: "About" },
+  { title: "Press Releases", description: "Official statements from Zoiko Telecom", href: "/press-releases", icon: "book", category: "About" },
+  { title: "Modern Slavery Policy", description: "Our modern slavery statement", href: "/legal-modern-slavery-policy", icon: "book", category: "About" },
 ];
 
 const MENUS: [SearchCategory, NavDropdown][] = [
