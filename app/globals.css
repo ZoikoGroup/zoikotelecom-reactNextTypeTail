@@ -24,3 +24,79 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ─── Home hero ─────────────────────────────────────────────── */
+
+/* Services strip under the home banner. Figma: fill #E91E8C 16% →
+   #0A0C3C 75% → #0A0C3C 92%, 1px border #D91C7B → #5EA4CD. */
+.hero-strip {
+  position: relative;
+  border-radius: 1rem;
+  background: linear-gradient(
+    90deg,
+    rgba(233, 30, 140, 0.16) 0%,
+    rgba(10, 12, 60, 0.75) 50%,
+    rgba(10, 12, 60, 0.92) 100%
+  );
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Gradient border: a 1px ring cut out with a mask. Longhand mask
+   properties only, so nothing can reset the composite mode and fill the
+   whole strip with the border colours. */
+.hero-strip::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #d91c7b, #5ea4cd);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  -webkit-mask-clip: content-box, border-box;
+  -webkit-mask-origin: content-box, border-box;
+  -webkit-mask-composite: xor;
+  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-clip: content-box, border-box;
+  mask-origin: content-box, border-box;
+  mask-composite: exclude;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes hero-zoom {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Staggered entrance: set --d (e.g. 150ms) on each element. */
+.hero-rise {
+  animation: hero-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: var(--d, 0ms);
+}
+
+.hero-zoom {
+  animation: hero-zoom 1.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-rise,
+  .hero-zoom {
+    animation: none;
+  }
+}
