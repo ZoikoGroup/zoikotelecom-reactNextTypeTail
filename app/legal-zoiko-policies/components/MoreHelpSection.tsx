@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const IMG = "/Images/legal-zoiko-policies";
 const LINKS = [
-  { img: "more-vulnerability", alt: "Two people looking at a laptop together", tag: "Legal", title: "Vulnerability Policy", text: "Support if things are harder right now.", cta: "Read the policy", href: "/vulnerability-policy" },
+  { img: "more-vulnerability", alt: "Two people looking at a laptop together", tag: "Legal", title: "Vulnerability Policy", text: "Support if things are harder right now.", cta: "Read the policy", href: "/legal-vulnerability-policy" },
   { img: "more-help-centre", alt: "A person typing on a laptop", tag: "Support", title: "Help Centre", text: "Guides and answers.", cta: "Visit Help Centre", href: "/support-help-center" },
   { img: "more-contact", alt: "A laptop on a desk", tag: "Support", title: "Contact Support", text: "Ask us about a policy.", cta: "Contact us", href: "/contact" },
 ];
