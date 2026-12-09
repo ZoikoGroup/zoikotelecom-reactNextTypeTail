@@ -11,7 +11,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Type-check on GitHub's runner (fast, plenty of memory). Doing this inside
+  # `next build` on the VM took longer than the whole 45 min deploy limit.
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Type-check
+        run: npx tsc --noEmit -p .
+
   deploy:
+    needs: typecheck
     runs-on: ubuntu-latest
     steps:
       - name: Deploy via SSH
@@ -79,7 +94,8 @@ jobs:
 
             sudo rm -rf node_modules .next
             npm ci --no-audit --no-fund
-            npm run build
+            # Types were already checked by the "typecheck" job.
+            SKIP_TYPECHECK=1 npm run build
             NEW_BUILD_ID="$(cat .next/BUILD_ID)"
             echo "Build $NEW_BUILD_ID finished (the live site was untouched during the build)"
 
