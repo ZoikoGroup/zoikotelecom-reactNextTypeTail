@@ -29,12 +29,26 @@ jobs:
     needs: typecheck
     runs-on: ubuntu-latest
     steps:
+      # A busy VM can refuse SSH for a while ("ssh: handshake failed: EOF").
+      # Wait up to 10 min for it to answer instead of failing at once.
+      - name: Wait for the VM's SSH
+        env:
+          HOST: ${{ secrets.GCP_HOST }}
+        run: |
+          for i in $(seq 1 20); do
+            if ssh-keyscan -T 15 "$HOST" 2>/dev/null | grep -q .; then echo "SSH is up"; exit 0; fi
+            echo "SSH not answering yet (attempt $i/20)"; sleep 30
+          done
+          echo "The VM did not answer SSH for 10 minutes. Restart it from the GCP console, then re-run this job."
+          exit 1
+
       - name: Deploy via SSH
         uses: appleboy/ssh-action@v1.0.3
         with:
           host: ${{ secrets.GCP_HOST }}
           username: ${{ secrets.GCP_USER }}
           key: ${{ secrets.GCP_SSH_PRIVATE_KEY }}
+          timeout: 60s
           command_timeout: 45m
           script: |
             # How this deploy works
@@ -93,9 +107,13 @@ jobs:
             done
 
             sudo rm -rf node_modules .next
-            npm ci --no-audit --no-fund
+            # Low CPU priority (nice) so the live site and SSH stay responsive
+            # during the build, and a hard time limit so a stuck install/build
+            # is killed instead of running on after this SSH session ends and
+            # choking the VM (which made the next deploy's SSH login fail).
+            timeout --kill-after=1m 10m nice -n 10 npm ci --no-audit --no-fund
             # Types were already checked by the "typecheck" job.
-            SKIP_TYPECHECK=1 npm run build
+            SKIP_TYPECHECK=1 timeout --kill-after=1m 25m nice -n 10 npm run build
             NEW_BUILD_ID="$(cat .next/BUILD_ID)"
             echo "Build $NEW_BUILD_ID finished (the live site was untouched during the build)"
 
