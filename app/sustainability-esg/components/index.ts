@@ -1,7 +1,12 @@
 export { default as EsgHero } from "./EsgHero";
+export { default as EsgCommitmentsSection } from "./EsgCommitmentsSection";
 export { default as EsgPillarsSection } from "./EsgPillarsSection";
-export { default as EsgEvidenceSection } from "./EsgEvidenceSection";
-export { default as EsgPolicyBanner } from "./EsgPolicyBanner";
-export { default as EsgRelatedInfoSection } from "./EsgRelatedInfoSection";
+export { default as EsgMetricsSection } from "./EsgMetricsSection";
+export { default as EsgEmissionsSection } from "./EsgEmissionsSection";
+export { default as EsgGreenClaimsSection } from "./EsgGreenClaimsSection";
+export { default as EsgDevicesSection } from "./EsgDevicesSection";
+export { default as EsgReportingSection } from "./EsgReportingSection";
+export { default as EsgSourcesSection } from "./EsgSourcesSection";
 export { default as EsgFaqSection } from "./EsgFaqSection";
-export { default as EsgApproachCta } from "./EsgApproachCta";
+export { default as EsgRelatedPagesSection } from "./EsgRelatedPagesSection";
+export { default as EsgHoldUsCta } from "./EsgHoldUsCta";
