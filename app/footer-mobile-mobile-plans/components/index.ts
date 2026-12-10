@@ -1,0 +1,9 @@
+export { default as MobilePlansHero } from "./MobilePlansHero";
+export { default as StartHereSection } from "./StartHereSection";
+export { default as PlanAnatomySection } from "./PlanAnatomySection";
+export { default as SwitchingNumberSection } from "./SwitchingNumberSection";
+export { default as BeforeYouChooseSection } from "./BeforeYouChooseSection";
+export { default as ComparePlansBanner } from "./ComparePlansBanner";
+export { default as MobileFaqsSection } from "./MobileFaqsSection";
+export { default as KeepExploringMobileSection } from "./KeepExploringMobileSection";
+export { default as MobilePlansCta } from "./MobilePlansCta";
