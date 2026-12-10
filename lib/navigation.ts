@@ -62,7 +62,7 @@ export const FOOTER_TOP_SECTIONS: readonly NavSection[] = [
     icon: "smartphone",
     href: "/ee-mobile-plans",
     links: [
-      { label: "Mobile Plans", href: "/ee-mobile-plans" },
+      { label: "Mobile Plans", href: "/footer-mobile-mobile-plans" },
       { label: "Phone & SIM Plans", href: "/sim-only-plans" },
       { label: "Multi-line Plans", href: "/multi-line-plans" },
       { label: "Roaming & International", href: "/roaming-international" },
