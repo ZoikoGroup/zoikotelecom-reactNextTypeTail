@@ -1,129 +1,107 @@
-"use client";
+import Image from "next/image";
+import SectionHeader from "./SectionHeader";
 
-import { useState } from "react";
-import { Plus } from "lucide-react";
-
-const sectionContent = {
-  step: "04",
-  eyebrow: "QUESTIONS",
-  headingPrefix: "Sustainability ",
-  headingAccent: "(ESG)",
-} as const;
-
-const faqs = [
+const faqItems = [
   {
-    question: "What is ESG?",
+    question: "Is Zoiko Telecom carbon neutral?",
     answer:
-      "ESG stands for Environmental, Social and Governance — the three areas our published policy uses to set out our stated operational objectives and responsibilities.",
+      "No. We do not claim to be carbon neutral because that requires a full measured emissions footprint and credible offsets. Neither has been published yet.",
   },
   {
-    question: "Where is Zoiko Telecom’s policy?",
+    question: "Does Zoiko use renewable energy?",
     answer:
-      "You can read our full published ESG policy on our ESG policy page, which details our environmental, social, and governance objectives.",
+      "Preferring renewable energy and improving efficiency are stated objectives in our ESG Policy, not measured results. We will only publish a renewable share once we have verified contracts and kWh data.",
   },
   {
-    question: "What does the environmental policy cover?",
+    question: "What’s the difference between this page and the ESG Policy?",
     answer:
-      "Our environmental policy identifies energy efficiency, renewable energy, waste reduction, and recycling as stated objectives, while noting that partner network operations are distinct from our own.",
+      "Our ESG Policy sets out Zoiko Telecom’s formal commitments (approved 4 May 2024). This page separates those commitments from what we have actually measured so far — and lists claims we won’t make until we can prove them.",
   },
   {
-    question: "Does Zoiko publish carbon emissions?",
+    question: "Can I recycle my old phone with you?",
     answer:
-      "Performance figures, carbon emissions data, and certification badges are not included in the policy overview. Measured results will only be published alongside a clear methodology, scope, and reporting period.",
+      "We don’t run our own take-back or recycling scheme today. You can keep your phone longer, check our trade-in pages, or use an independent local electricals recycling point after removing your data and SIM.",
   },
   {
-    question: "Does the policy mean every service is carbon neutral?",
+    question: "Why don’t you show any numbers?",
     answer:
-      "No. Having a stated policy objective does not make any service carbon neutral; any such claim depends on measured, verified evidence.",
+      "We haven’t published checked Scope 1, 2 or 3 emissions or energy figures yet. Instead of showing zero or rough estimates, we label each metric as “Not published” until we can show the period, method and limits.",
   },
   {
-    question: "Can I recycle a device with Zoiko?",
+    question: "How do I challenge a claim?",
     answer:
-      "Please contact us directly for confirmed disposal or take-back instructions rather than assuming a collection point, as options depend on the equipment and current arrangements.",
-  },
-  {
-    question: "What are the social objectives?",
-    answer:
-      "The policy sets out diversity and inclusion, supporting communities, and maintaining an ethical supply chain and business practices as stated objectives.",
-  },
-  {
-    question: "How is governance addressed?",
-    answer:
-      "Governance focuses on transparency about how we work, identifying and managing risks, and responsible decision-making backed by legal compliance and accountability.",
-  },
-  {
-    question: "When was the policy approved?",
-    answer:
-      "Per the published policy, it was approved on 4 May 2024 and is reviewed annually or as needed.",
-  },
-  {
-    question: "How can I raise a question about ESG information?",
-    answer:
-      "If you have a question about our ESG policy or spot something that appears out of date, please get in touch through our Contact page.",
+      "If you spot a sustainability or green claim from Zoiko Telecom that you think we can’t back up, get in touch through our Contact page and we’ll review it.",
   },
 ] as const;
 
 export default function EsgFaqSection() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
-
-  const toggleItem = (index: number) => {
-    setOpenIndex((prev) => (prev === index ? null : index));
-  };
-
   return (
-    <section className="w-full bg-white px-4 py-14 sm:px-8 lg:px-12">
-      <div className="mx-auto max-w-[1120px]">
-        {/* Left-aligned section header */}
-        <div>
-          <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em]">
-            <span className="italic text-[#e093b9]">{sectionContent.step}</span>
-            <span className="text-[#9d175d]">{sectionContent.eyebrow}</span>
-          </p>
-
-          <h2 className="mt-2.5 text-3xl font-extrabold tracking-[-0.025em] text-[#0c1438] sm:text-[36px]">
-            {sectionContent.headingPrefix}
-            <span className="font-semibold italic text-[#b81d78]">
-              {sectionContent.headingAccent}
-            </span>
-          </h2>
+    <section
+      aria-labelledby="esg-section-09"
+      className="w-full px-6 py-[50px] sm:px-10 lg:px-[120px]"
+      style={{
+        background:
+          "linear-gradient(180deg, rgba(245, 243, 255, 1) 0%, rgba(255, 255, 255, 1) 100%)",
+      }}
+    >
+      <div className="mx-auto flex w-full max-w-[1200px] flex-col items-start gap-[34px] lg:flex-row">
+        {/* Left Image Column */}
+        <div
+          className="relative h-[320px] w-full shrink-0 overflow-hidden rounded-[30px] lg:h-[460px] lg:w-[380px]"
+          style={{
+            background:
+              "linear-gradient(130deg, rgba(20, 30, 99, 1) 0%, rgba(123, 63, 228, 1) 61%, rgba(224, 18, 124, 1) 100%)",
+          }}
+        >
+          <Image
+            src="/Images/sustainability-esg/faq-solar-panels-6ce69a.png"
+            alt="Solar panels under a bright cloudy sky"
+            fill
+            sizes="(max-width: 1024px) 100vw, 380px"
+            className="object-cover"
+          />
         </div>
 
-        {/* Two-column FAQ grid */}
-        <div className="mt-7 grid grid-cols-1 items-start gap-3.5 md:grid-cols-2">
-          {faqs.map((item, index) => {
-            const isOpen = openIndex === index;
+        {/* Right FAQ Column */}
+        <div className="flex w-full flex-1 flex-col gap-[28px]">
+          <SectionHeader
+            number="09"
+            eyebrow="Questions"
+            align="left"
+            headingId="esg-section-09"
+            title={
+              <>
+                Sustainability <span className="text-[#A3237D]">FAQs</span>
+              </>
+            }
+          />
 
-            return (
-              <div
+          <div className="flex w-full flex-col gap-[14px]">
+            {faqItems.map((item) => (
+              <details
                 key={item.question}
-                className="overflow-hidden rounded-xl border border-[#eaecf4] bg-white shadow-[0_2px_10px_rgba(15,23,42,0.03)] transition hover:border-[#dce0ee]"
+                className="group rounded-[16px] border border-[#E3E6F2] bg-white px-[22px] py-[18px] transition hover:border-[#CFD5EB]"
               >
-                <button
-                  type="button"
-                  onClick={() => toggleItem(index)}
-                  aria-expanded={isOpen}
-                  className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
+                <summary
+                  className="flex cursor-pointer list-none items-center justify-between gap-4 text-[16px] font-semibold leading-[25px] text-[#0A1446] [&::-webkit-details-marker]:hidden"
+                  style={{ fontFamily: "var(--font-poppins), sans-serif" }}
                 >
-                  <span className="text-[13.5px] font-semibold leading-snug text-[#0c1438] sm:text-[14px]">
-                    {item.question}
-                  </span>
-
-                  <Plus
-                    className={`h-4 w-4 shrink-0 stroke-[2.5] text-[#c81878] transition-transform duration-200 ${
-                      isOpen ? "rotate-45" : ""
-                    }`}
+                  <span>{item.question}</span>
+                  <span
                     aria-hidden="true"
-                  />
-                </button>
+                    className="flex h-[25px] w-[14.81px] shrink-0 items-center justify-center text-[22px] font-semibold leading-[22px] text-[#E0127C] transition-transform duration-200 group-open:rotate-45"
+                    style={{ fontFamily: "var(--font-poppins), sans-serif" }}
+                  >
+                    +
+                  </span>
+                </summary>
 
-                {isOpen && (
-                  <div className="border-t border-[#f1f3f9] px-5 pb-4 pt-3 text-[13px] leading-[1.6] text-[#4b5563]">
-                    {item.answer}
-                  </div>
-                )}
-              </div>
-            );
-          })}
+                <p className="mt-3 border-t border-[#EEF0F6] pt-3 text-[14px] font-normal leading-[22.4px] text-[#3A4268]">
+                  {item.answer}
+                </p>
+              </details>
+            ))}
+          </div>
         </div>
       </div>
     </section>

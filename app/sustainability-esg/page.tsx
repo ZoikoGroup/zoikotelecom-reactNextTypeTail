@@ -1,23 +1,33 @@
 import {
   EsgHero,
+  EsgCommitmentsSection,
   EsgPillarsSection,
-  EsgEvidenceSection,
-  EsgPolicyBanner,
-  EsgRelatedInfoSection,
+  EsgMetricsSection,
+  EsgEmissionsSection,
+  EsgGreenClaimsSection,
+  EsgDevicesSection,
+  EsgReportingSection,
+  EsgSourcesSection,
   EsgFaqSection,
-  EsgApproachCta,
+  EsgRelatedPagesSection,
+  EsgHoldUsCta,
 } from "./components";
 
-export default function EsgPage() {
+export default function SustainabilityEsgPage() {
   return (
-    <main>
+    <main className="flex w-full flex-col items-center bg-white pb-[96px]">
       <EsgHero />
+      <EsgCommitmentsSection />
       <EsgPillarsSection />
-      <EsgEvidenceSection />
-      <EsgPolicyBanner />
-      <EsgRelatedInfoSection />
+      <EsgMetricsSection />
+      <EsgEmissionsSection />
+      <EsgGreenClaimsSection />
+      <EsgDevicesSection />
+      <EsgReportingSection />
+      <EsgSourcesSection />
       <EsgFaqSection />
-      <EsgApproachCta />
+      <EsgRelatedPagesSection />
+      <EsgHoldUsCta />
     </main>
   );
 }

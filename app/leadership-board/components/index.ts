@@ -1,8 +1,9 @@
 export { default as LeadershipBoardHero } from "./LeadershipBoardHero";
-export { default as StartWithThePublicRegister } from "./StartWithThePublicRegister";
-export { default as DirectorsAndExecutivesComparison } from "./DirectorsAndExecutivesComparison";
-export { default as LeadershipProfilesOnceApproved } from "./LeadershipProfilesOnceApproved";
-export { default as HowTheCompanyIsGoverned } from "./HowTheCompanyIsGoverned";
-export { default as RelatedInformationBoardSection } from "./RelatedInformationBoardSection";
-export { default as LeadershipAndBoardQuestions } from "./LeadershipAndBoardQuestions";
-export { default as QuestionsAboutOurCompanyBanner } from "./QuestionsAboutOurCompanyBanner";
+export { default as OfficersSection } from "./OfficersSection";
+export { default as StructureSection } from "./StructureSection";
+export { default as CommitmentsSection } from "./CommitmentsSection";
+export { default as GovernanceRegisterSection } from "./GovernanceRegisterSection";
+export { default as WontPublishAndCheckSection } from "./WontPublishAndCheckSection";
+export { default as GovernanceFaqSection } from "./GovernanceFaqSection";
+export { default as KeepExploringSection } from "./KeepExploringSection";
+export { default as GovernanceOutOfDateCta } from "./GovernanceOutOfDateCta";
