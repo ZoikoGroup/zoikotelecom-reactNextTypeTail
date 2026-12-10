@@ -82,6 +82,7 @@ const PAGE_KEYWORDS: Record<string, string[]> = {
   "/legal-esg-policy": ["esg", "environment", "sustainability", "green"],
   "/why-zoiko": ["why", "reviews", "benefits"],
   "/about-why-zoiko": ["why zoiko", "why choose", "reasons", "about"],
+  "/about-our-network": ["network", "coverage", "signal", "5g", "4g", "fibre", "ofcom", "mast"],
 };
 
 /** Pages that are not in the navbar menus but should be findable. */
@@ -104,6 +105,7 @@ const EXTRA_PAGES: Omit<SearchEntry, "id" | "keywords">[] = [
   { title: "Vulnerability Policy", description: "Support for customers in vulnerable circumstances", href: "/legal-vulnerability-policy", icon: "shield", category: "About" },
   { title: "Accessibility", description: "Reading options, known issues and how to report a barrier", href: "/legal-accessibility", icon: "shield", category: "About" },
   { title: "Why Zoiko?", description: "Honest reasons to choose Zoiko Telecom, and what to check first", href: "/about-why-zoiko", icon: "users", category: "About" },
+  { title: "Our Network", description: "How our services reach you, and how to check coverage and availability", href: "/about-our-network", icon: "globe", category: "About" },
   { title: "Press Releases", description: "Official statements from Zoiko Telecom", href: "/press-releases", icon: "book", category: "About" },
   { title: "Modern Slavery Policy", description: "Our modern slavery statement", href: "/legal-modern-slavery-policy", icon: "book", category: "About" },
 ];

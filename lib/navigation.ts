@@ -180,7 +180,7 @@ export const FOOTER_BOTTOM_SECTIONS: readonly NavSection[] = [
       { label: "Leadership & Governance", href: "/leadership-board" },
       { label: "Sustainability (ESG)", href: "/sustainability-esg" },
       { label: "Careers", href: "/careers-at-zoiko" },
-      { label: "Our Network", href: "#" },
+      { label: "Our Network", href: "/about-our-network" },
       { label: "Contact Us", href: "/contact" },
     ],
   },
