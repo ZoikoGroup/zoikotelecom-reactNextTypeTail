@@ -63,11 +63,11 @@ export const FOOTER_TOP_SECTIONS: readonly NavSection[] = [
     href: "/ee-mobile-plans",
     links: [
       { label: "Mobile Plans", href: "/footer-mobile-mobile-plans" },
-      { label: "Phone & SIM Plans", href: "/sim-only-plans" },
-      { label: "Multi-line Plans", href: "/multi-line-plans" },
-      { label: "Roaming & International", href: "/roaming-international" },
+      { label: "Phone & SIM Plans", href: "/footer-phone-sim-plans" },
+      { label: "Multi-line Plans", href: "/footer-multi-line-plans" },
+      { label: "Roaming & International", href: "/footer-roaming-internationals" },
       { label: "eSIM", href: "/esim" },
-      { label: "Student & Youth Plans", href: "/student-youth-plans" },
+      { label: "Student & Youth Plans", href: "/footer-student-youth-plans" },
     ],
   },
   {
