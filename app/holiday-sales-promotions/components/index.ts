@@ -1,0 +1,12 @@
+export { default as HolidayHeroAndOffer } from "./HolidayHeroAndOffer";
+export { default as KeyDatesSection } from "./KeyDatesSection";
+export { default as BroadbandDealsSection } from "./BroadbandDealsSection";
+export { default as EsimPlansSection } from "./EsimPlansSection";
+export { default as WhatsCoveredSection } from "./WhatsCoveredSection";
+export { default as SavingCalculatorSection } from "./SavingCalculatorSection";
+export { default as HowItWorksSection } from "./HowItWorksSection";
+export { default as WhoCanAndQuoteFormSection } from "./WhoCanAndQuoteFormSection";
+export { default as NotABusinessSection } from "./NotABusinessSection";
+export { default as OfferTermsSection } from "./OfferTermsSection";
+export { default as OfferFaqsSection } from "./OfferFaqsSection";
+export { default as HolidayBottomCta } from "./HolidayBottomCta";
