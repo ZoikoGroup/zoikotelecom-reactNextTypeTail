@@ -1,7 +1,7 @@
 "use client";
 
 import { ReactNode } from "react";
-// import WelcomePopup from "@/components/WelcomePopup";
+import HolidaySalePopup from "./HolidaySalePopup";
 
 export default function HomeClientWrapper({
   children,
@@ -10,7 +10,8 @@ export default function HomeClientWrapper({
 }) {
   return (
     <>
-      {/* The popup runs here client-side */}
+      {/* Holiday Sale popup: opens on every homepage visit/refresh */}
+      <HolidaySalePopup />
 
       {/* Your massive 2000-line homepage content */}
       {children}
